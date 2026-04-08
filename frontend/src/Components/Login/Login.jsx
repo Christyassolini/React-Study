@@ -19,15 +19,15 @@ const Login = () => {
         <div className="container">
             <form onSubmit={handleSubmit}>
                 <h1>Acesse o sistema</h1>
-                <div>
+                <div class = "input-field">
                     <input type="email" placeholder='E-mail' onChange={(e) => setUsername(e.target.value)} />
                     <FaUser className="icon" />
                 </div>
-                <div>
+                <div class = "input-field">
                     <input type="password" placeholder='Senha' onChange={(e) => setPassword(e.target.value)} />
                     <FaLock className="icon" />
                 </div>
-                <div className="recal-forget">
+                <div className="recall-forget">
                     <label htmlFor="">
                         <input type="checkbox" />
                         Lembre de mim
@@ -37,9 +37,9 @@ const Login = () => {
 
                 <button>Entrar</button>
 
-                <div className="singup-link">
+                <div className="signup-link">
                     <p>
-                        Não tem uma conta <a href="#">Registrar-se</a>
+                        Não tem uma conta? <a href="#">Registrar-se</a>
                     </p>
                 </div>
             </form>
